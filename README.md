@@ -1,6 +1,6 @@
 # Dossier 10·08·23
 
-Un mini escape game romantique en français, construit en HTML/CSS/JavaScript sans compilation ni dépendances.
+Un mini escape game en français, construit en HTML/CSS/JavaScript sans compilation ni dépendances.
 
 ## Personnaliser le dossier
 
@@ -17,10 +17,3 @@ Les étapes et leurs contenus se modifient dans `CONFIG`, au début de `script.j
 La photo du puzzle se trouve dans `assets/foto_amsterdam.jpeg`. Le puzzle comporte 16 pièces ; la photo reste fortement floutée jusqu'à la résolution.
 
 À la fin, le code s'affiche avec la consigne de l'envoyer à Francesco, qui répondra d'aller ouvrir la boîte aux lettres. La progression est conservée dans le navigateur ; « Réinitialiser la partie » l'efface sur cet appareil.
-
-## Publier avec GitHub Pages
-
-1. Ajoute les fichiers de ce dossier à un dépôt GitHub.
-2. Dans **Settings → Pages**, choisis **Deploy from a branch**, puis la branche `main` et le dossier `/ (root)`.
-3. Enregistre et attends la publication : GitHub Pages affichera l'adresse du site dans ses paramètres.
-
