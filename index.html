@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c1116">
+    <meta name="description" content="Dossier privé : retrouve la combinaison en déchiffrant vos souvenirs.">
+    <title>Dossier 10·08·23 — Archives privées</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#" data-home aria-label="Retour à l'accueil">
+        <span class="brand-mark">◈</span>
+        <span>ARCHIVES PRIVÉES</span>
+      </a>
+      <button class="reset-button" type="button" data-reset>Réinitialiser la partie</button>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro-row">
+        <div>
+          <p class="eyebrow"><span class="status-light"></span> DOSSIER CLASSIFIÉ · ACCÈS RESTREINT</p>
+          <h1>Dossier <em>10·08·23</em></h1>
+          <p class="intro-copy">Résous les épreuves pour débloquer le cadeau. À la fin de chaque épreuve, tu gagneras un chiffre : aligne-les dans l'ordre pour former le code, puis envoie-le à Francesco par message. Si le code est bon, il te donnera accès à ta surprise.</p>
+        </div>
+        <div class="progress-card" aria-live="polite">
+          <span class="progress-label">ÉPREUVES RÉSOLUES</span>
+          <strong data-progress-count>0 / 7</strong>
+          <div class="progress-track"><span data-progress-bar></span></div>
+        </div>
+      </section>
+
+      <nav class="stage-nav" aria-label="Étapes du dossier" data-stage-nav></nav>
+
+      <section class="game-card" data-game aria-live="polite"></section>
+
+      <footer class="site-footer">
+        <span>CANAL SÉCURISÉ <i>·</i> PROGRESSION STOCKÉE SUR CET APPAREIL</span>
+        <span class="footer-signal" aria-hidden="true">●</span>
+      </footer>
+    </main>
+  </body>
+</html>
