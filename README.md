@@ -1,6 +1,6 @@
 # Dossier 10·08·23
 
-Un mini escape game en français, construit en HTML/CSS/JavaScript sans compilation ni dépendances.
+Un mini escape game en français, construit en HTML/CSS/JavaScript sans compilation ni dépendances à cette adresse : https://frasper8.github.io/cadeau/.
 
 ## Personnaliser le dossier
 
