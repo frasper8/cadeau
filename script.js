@@ -337,6 +337,14 @@ function renderTimeline(stage) {
 
 function renderMap(stage) {
   return `${heading(stage, currentStageIndex())}
+    <div class="map-rules">
+      <span class="map-rules-title">Règles du jeu</span>
+      <ul>
+        <li>Clique sur la carte jusqu'à trouver le point exact du <strong>Mamma Mia</strong>.</li>
+        <li>À chaque clic, un <strong>score</strong> s'affiche à côté du plan.</li>
+        <li><strong>Plus ce score est bas, plus tu te rapproches du Mamma Mia !</strong></li>
+      </ul>
+    </div>
     <div class="map-game">
       <div class="memory-map" data-map aria-label="Carte souvenir interactive">
         <svg viewBox="0 0 600 410" preserveAspectRatio="none" aria-hidden="true">
